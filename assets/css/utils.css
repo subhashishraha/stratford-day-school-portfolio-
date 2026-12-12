@@ -1,0 +1,364 @@
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+    width: min(1366px, calc(100% - 30px));
+    margin-inline: auto;
+}
+
+.container-fluid{
+    width: 100%;
+    padding-inline: 15px;
+}
+
+/* =========================
+   DISPLAY
+========================= */
+
+.d-flex{
+    display: flex;
+}
+
+.d-grid{
+    display: grid;
+}
+
+.d-block{
+    display: block;
+}
+
+.d-inline{
+    display: inline-block;
+}
+
+/* =========================
+   FLEX UTILITIES
+========================= */
+
+.flex-wrap{
+    flex-wrap: wrap;
+}
+
+.flex-column{
+    flex-direction: column;
+}
+
+.jcc{
+    justify-content: center;
+}
+
+.jcb{
+    justify-content: space-between;
+}
+
+.jca{
+    justify-content: space-around;
+}
+
+.aic{
+    align-items: center;
+}
+
+.aifs{
+    align-items: flex-start;
+}
+
+.aife{
+    align-items: flex-end;
+}
+
+/* =========================
+   GRID UTILITIES
+========================= */
+
+.grid-2{
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-3{
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-4{
+    grid-template-columns: repeat(4, 1fr);
+}
+
+/* =========================
+   GAP
+========================= */
+
+.gap-10{
+    gap: 10px;
+}
+
+.gap-15{
+    gap: 15px;
+}
+
+.gap-20{
+    gap: 20px;
+}
+
+.gap-30{
+    gap: 30px;
+}
+
+.gap-40{
+    gap: 40px;
+}
+
+.gap-70{
+    gap: 70px;
+}
+/* =========================
+   TEXT ALIGN
+========================= */
+
+.text-center{
+    text-align: center;
+}
+
+.text-left{
+    text-align: left;
+}
+
+.text-right{
+    text-align: right;
+}
+
+/* =========================
+   WIDTH
+========================= */
+
+.w-100{
+    width: 100%;
+}
+
+.h-100{
+    height: 100%;
+}
+
+/* =========================
+   POSITION
+========================= */
+
+.position-relative{
+    position: relative;
+}
+
+.position-absolute{
+    position: absolute;
+}
+
+/* =========================
+   SECTION SPACING
+========================= */
+
+.section-padding{
+    padding-block: 100px;
+}
+
+.section-padding-sm{
+    padding-block: 70px;
+}
+
+/* =========================
+   MARGIN
+========================= */
+
+.mb-10{
+    margin-bottom: 10px;
+}
+
+.mb-20{
+    margin-bottom: 20px;
+}
+
+.mb-30{
+    margin-bottom: 30px;
+}
+
+.mb-40{
+    margin-bottom: 40px;
+}
+
+.mb-50{
+    margin-bottom: 50px;
+}
+
+/* =========================
+   PADDING
+========================= */
+
+.p-20{
+    padding: 20px;
+}
+
+.p-30{
+    padding: 30px;
+}
+
+/* =========================
+   BORDER RADIUS
+========================= */
+
+.radius-sm{
+    border-radius: var(--radius-sm);
+}
+
+.radius-md{
+    border-radius: var(--radius-md);
+}
+
+.radius-lg{
+    border-radius: var(--radius-lg);
+}
+
+.radius-xl{
+    border-radius: var(--radius-xl);
+}
+
+/* =========================
+   SHADOW
+========================= */
+
+.shadow-sm{
+    box-shadow: var(--shadow-sm);
+}
+
+.shadow-md{
+    box-shadow: var(--shadow-md);
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding-inline: 28px;
+    border-radius: 999px;
+    font-weight: 700;
+    transition: var(--transition);
+    text-transform: capitalize;
+}
+
+.btn-primary{
+    background: var(--secondary-color);
+    color: var(--accent-color);
+}
+
+.btn-primary:hover{
+    background: var(--secondary-color);
+    color: var(--white);
+}
+
+.btn-yellow{
+    background: var(--accent-color);
+    color: var(--black);
+}
+
+/* =========================
+   SECTION TITLE
+========================= */
+
+.section-subtitle{
+    color: var(--accent-color);
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.section-title{
+    color: var(--secondary-color);
+    font-size: clamp(32px, 4vw, 56px);
+    font-weight: 900;
+    line-height: 1.1;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+    background: var(--secondary-color);
+    color: var(--white);
+    border-radius: 24px;
+    overflow: hidden;
+    margin: 0 15px;
+
+    h3{
+        font-size: 20px;
+        color: var(--accent-color);
+        text-transform: uppercase;
+        font-weight: 700;
+        padding-inline: 30px;
+        padding-block: 14px;
+    }
+}
+
+/* =========================
+   IMAGE OVERLAY
+========================= */
+
+.img-overlay{
+    position: relative;
+    overflow: hidden;
+}
+
+.img-overlay::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+}
+
+.img-fit{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.img-fluid{
+    max-width: 100%;
+    height: auto;
+}
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 991px){
+
+    .grid-4{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section-padding{
+        padding-block: 80px;
+    }
+}
+
+@media (max-width: 767px){
+
+    .grid-2,
+    .grid-3,
+    .grid-4{
+        grid-template-columns: 1fr;
+    }
+
+    .d-flex{
+        flex-wrap: wrap;
+    }
+
+    .section-padding{
+        padding-block: 60px;
+    }
+
+    .section-title{
+        font-size: 36px;
+    }
+}
